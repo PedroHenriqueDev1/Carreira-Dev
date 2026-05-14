@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Tabelas" content="width=device-width, initial-scale=1.0">
+    <title>Tabela simples 1</title>
+</head>
+<body>
+    <h2>Tabela simples</h2>
+    <table width="100%" border="1">
+        <tbody>
+            <th>Nome</th>
+            <th>Cargo</th>
+            <th>Idade</th>
+        </tbody>
+            <td>Vitor</td>
+            <td>Aluno</td>
+            <td>20</td>
+        <tr>
+            <td>Gabriel</td>
+            <td>Professor</td>
+            <td>60</td>
+        </tr>
+        <tr>
+            <td>Jonathan</td>
+            <td>Aluno</td>
+            <td>18</td>
+        </tr>
+        <tr>
+            <td>Layla</td>
+            <td>Aluna</td>
+            <td>21</td>
+        </tr>
+        <tfoot>
+            <th>Total</th>
+            <th colspan="2">5 pessoas</th>
+        </tfoot>
+
+    </table>
+    
+</body>
+</html>
